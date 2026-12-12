@@ -49,7 +49,7 @@
     "events.once": "^2.0.2",
     "minimist": "^1.2.8",
     "p-defer": "^3.0.0",
-    "proxy-agent": "^6.5.0",
+    "proxy-agent": "^8.0.3",
     "proxy-from-env": "^1.1.0",
     "rc": "^1.2.8",
     "rimraf": "^6.0.1",
